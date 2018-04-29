@@ -7,7 +7,6 @@ I will keep track of all changes to child modules at a high level with this repo
 # How the versioning works:
 
 **Magor version:**
-
 I will only increment the major version if there are breaking changes in one of the child modules.
 
 **Minor version:**
