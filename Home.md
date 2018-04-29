@@ -23,3 +23,6 @@ The easiest way to access this module is to retrieve it from the Powershell publ
 
 **Upgrade and existing module:**
 `Update-Module -Name ECS.All`
+
+Contributions:
+Presuming someone wants to help make this module better or any of my child modules better, by all means it's appreciated.    Feel free to submit a pull request, and if everything checks out, I'll commit it, and also provide credit for your contributions.
