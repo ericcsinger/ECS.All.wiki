@@ -15,7 +15,11 @@ This number will be incremented every time a new child module is created or if a
 **Revision version:**
 This number will be incremented every time a child module is has a revision change, or if I make a minor change to this module.
 
+# How to retrieve this module:
+The easiest way to access this module is to retrieve it from the Powershell public repository.
 
+**Install Module:**
+`Install-Module -Name ECS.All`
 
-
-
+**Upgrade and existing module:**
+`Update-Module -Name ECS.All`
