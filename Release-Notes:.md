@@ -3,6 +3,6 @@ This is the initial release, which includes this module.  All child module chang
 
 **Child Module:**
 
-Child Module Name | Child Module Version | Type of Change
---- | --- | ---
-ECS.LocalGPO | 1.0.0 | New Release
+Child Module Name | Child Module Version | Type of Change | Repo Page
+--- | --- | --- | ---
+ECS.LocalGPO | 1.0.0 | New Release | https://github.com/ericcsinger/ECS.LocalGPO
